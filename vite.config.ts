@@ -7,6 +7,8 @@ import { VitePWA } from "vite-plugin-pwa";
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // GitHub Pages project site is served under /lookscanned.io/
+  base: process.env.GITHUB_PAGES === 'true' ? '/lookscanned.io/' : '/',
   assetsInclude: ["**/*.pfb", "**/*.ttf"],
   plugins: [
     vue(),
