@@ -1,0 +1,30 @@
+@media screen {
+body,body button,body input,body select,body textarea{font-family:var(--n-font)}
+body :focus-visible{outline:var(--n-focus)!important;outline-offset:var(--n-1)}
+body input,body select{accent-color:var(--n-accent)}
+body :is(button,select,a){touch-action:manipulation}
+@media(pointer:coarse){body :is(button:not(.n-base-close),select){min-height:var(--n-control)}}
+body,body.dark,#app .n-config-provider{background:var(--n-bg);color:var(--n-ink);font-family:var(--n-font)}
+body #app .n-button{--n-border-radius:var(--n-round)!important;min-height:var(--n-control);font-size:var(--n-caption);white-space:normal;max-width:100%}
+body #app :is(.n-button--primary-type,.n-button--success-type,.n-button--info-type){--n-color:var(--n-fill)!important;--n-color-hover:var(--n-accent)!important;--n-text-color:var(--n-on)!important;--n-border:none!important;--n-text-color-hover:var(--n-on)!important}
+body #app .n-button.n-button--dashed,body #app .n-button.n-button--tertiary{background:var(--n-soft);color:var(--n-accent)}
+#app .n-button__border{border:var(--n-border)!important;border-radius:var(--n-round)}
+#app .n-card,.n-modal,.n-notification{border:var(--n-border);border-radius:var(--n-panel);background:var(--n-paper);color:var(--n-ink);overflow-wrap:anywhere}
+#app .n-space{gap:var(--n-3)!important}
+#app .n-slider{--n-fill-color:var(--n-fill)!important;--n-fill-color-hover:var(--n-accent)!important}
+#app .n-switch{--n-rail-color-active:var(--n-fill)!important}
+#app h1{font-size:var(--n-title);line-height:var(--n-lead);color:var(--n-ink)}
+#app .main-container{box-sizing:border-box;max-width:var(--n-wide);width:100%;padding:var(--n-gutter);margin:0 auto}
+#app .main-container>.n-grid,#app .n-grid .n-grid{gap:var(--n-gap)!important}
+#app .n-card:has(.n-card-cover){overflow:hidden;box-shadow:none}
+#app .n-card-cover{background:var(--n-paper);padding:var(--n-2);box-sizing:border-box}
+#app .n-grid .n-grid>div>.n-card:has(.n-card-cover):before{display:block;padding:var(--n-3) var(--n-4);font-size:var(--n-caption);font-weight:600;border-bottom:var(--n-border);color:var(--n-muted);content:'原始文档'}
+#app .n-grid>div:nth-child(2)>.n-card:has(.n-card-cover):before{content:'扫描效果';color:var(--n-accent);background:var(--n-soft)}
+#app .n-card-header{padding:var(--n-4)}
+#app .n-card .n-card__content{padding:var(--n-4)}
+#app .n-slider{min-height:var(--n-6)}
+@media(max-width:839px){#app .main-container>.n-grid{display:flex!important;flex-direction:column}#app .main-container>.n-grid>div{min-width:0}}
+@media(min-width:840px){#app .main-container>.n-grid{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)!important}#app .main-container>.n-grid>div{grid-column:auto!important;min-width:0}}
+@media(min-width:1200px){#app .main-container>.n-grid{grid-template-columns:minmax(0,1fr) minmax(0,3fr)!important}}
+#app .animated-progress .n-button{background:var(--n-fill);color:var(--n-on);padding:var(--n-3);border-radius:var(--n-round)}
+}
