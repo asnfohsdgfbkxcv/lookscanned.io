@@ -6,17 +6,21 @@
       <div class="scan-switch-grid">
         <div class="scan-switch-row">
           <label id="scan-colorspace-label">{{ t('settings.colorspace.label') }}</label>
-          <n-switch v-model:value="colorful" aria-labelledby="scan-colorspace-label">
-            <template #checked>{{ t('settings.colorspace.colorful') }}</template>
-            <template #unchecked>{{ t('settings.colorspace.grayscale') }}</template>
-          </n-switch>
+          <div class="scan-switch-control">
+            <n-switch v-model:value="colorful" aria-labelledby="scan-colorspace-label" />
+            <span class="scan-switch-state">{{
+              t(colorful ? 'settings.colorspace.colorful' : 'settings.colorspace.grayscale')
+            }}</span>
+          </div>
         </div>
         <div class="scan-switch-row">
           <label id="scan-border-label">{{ t('settings.border.label') }}</label>
-          <n-switch v-model:value="config.border" aria-labelledby="scan-border-label">
-            <template #checked>{{ t('settings.border.true') }}</template>
-            <template #unchecked>{{ t('settings.border.false') }}</template>
-          </n-switch>
+          <div class="scan-switch-control">
+            <n-switch v-model:value="config.border" aria-labelledby="scan-border-label" />
+            <span class="scan-switch-state">{{
+              t(config.border ? 'settings.border.true' : 'settings.border.false')
+            }}</span>
+          </div>
         </div>
       </div>
       <ScanSliderControl

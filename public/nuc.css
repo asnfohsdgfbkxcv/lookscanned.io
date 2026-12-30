@@ -42,6 +42,8 @@ body #app .n-button.n-button--dashed,body #app .n-button.n-button--tertiary{back
 #app .scan-switch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--n-2)}
 #app .scan-switch-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--n-1);min-height:var(--n-control);font-size:var(--n-caption)}
 #app .scan-switch-row .n-switch{--n-rail-color:var(--n-switch-off)!important;--n-rail-color-active:var(--n-fill)!important;--n-text-color:var(--n-on)!important}
+#app .scan-switch-control{display:flex;align-items:center;gap:var(--n-1);min-width:0;flex-wrap:wrap}
+#app .scan-switch-state{font-size:var(--n-caption);color:var(--n-muted);line-height:var(--n-lead);overflow-wrap:anywhere}
 #app .scan-switch-row label{min-width:0;overflow-wrap:anywhere;color:var(--n-ink)}
 #app .scan-slider-control{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:var(--n-2);min-width:0}
 #app .scan-slider-heading{display:flex;align-items:baseline;gap:var(--n-1);justify-content:space-between;font-size:var(--n-caption);line-height:var(--n-lead);color:var(--n-ink)}
