@@ -1,0 +1,77 @@
+@media screen {
+body,body button,body input,body select,body textarea{font-family:var(--n-font)}
+body :focus-visible{outline:var(--n-focus)!important;outline-offset:var(--n-1)}
+body input,body select{accent-color:var(--n-accent)}
+body :is(button,select,a){touch-action:manipulation}
+@media(pointer:coarse){body :is(button:not(.n-base-close),select){min-height:var(--n-control)}}
+body,body.dark,#app .n-config-provider{background:var(--n-bg);color:var(--n-ink);font-family:var(--n-font)}
+body #app .n-button{--n-border-radius:var(--n-round)!important;min-height:var(--n-control);font-size:var(--n-caption);white-space:normal;max-width:100%}
+body #app :is(.n-button--primary-type,.n-button--success-type,.n-button--info-type){--n-color:var(--n-fill)!important;--n-color-hover:var(--n-fill-hover)!important;--n-color-pressed:var(--n-fill-pressed)!important;--n-color-focus:var(--n-fill-hover)!important;--n-text-color:var(--n-on)!important;--n-border:none!important;--n-text-color-hover:var(--n-on)!important;--n-text-color-pressed:var(--n-on)!important;--n-text-color-focus:var(--n-on)!important}
+body #app .n-button.n-button--dashed,body #app .n-button.n-button--tertiary{background:var(--n-soft);color:var(--n-accent)}
+#app .n-button__border{border:var(--n-control-border)!important;border-radius:var(--n-round)}
+#app .n-card,.n-modal,.n-notification{border:var(--n-border);border-radius:var(--n-panel);background:var(--n-paper);color:var(--n-ink);overflow-wrap:anywhere}
+#app .n-space{gap:var(--n-3)!important}
+#app .n-slider{--n-fill-color:var(--n-fill)!important;--n-fill-color-hover:var(--n-fill-hover)!important}
+#app .n-switch{--n-rail-color-active:var(--n-fill)!important}
+#app h1{font-size:var(--n-title);line-height:var(--n-lead);color:var(--n-ink)}
+#app .main-container{box-sizing:border-box;max-width:var(--n-wide);width:100%;padding:var(--n-gutter);margin:0 auto}
+#app .main-container>.n-grid,#app .n-grid .n-grid{gap:var(--n-gap)!important}
+#app .n-card:has(.n-card-cover){overflow:hidden;box-shadow:none}
+#app .n-card-cover{background:var(--n-paper);padding:var(--n-2);box-sizing:border-box}
+#app .n-card-header{padding:var(--n-4)}
+#app .n-card .n-card__content{padding:var(--n-4)}
+#app .n-slider{min-height:var(--n-6)}
+@media(max-width:839px){#app .main-container>.n-grid{display:flex!important;flex-direction:column}#app .main-container>.n-grid>div{min-width:0}}
+@media(min-width:840px){#app .main-container>.n-grid{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)!important}#app .main-container>.n-grid>div{grid-column:auto!important;min-width:0}}
+@media(min-width:1200px){#app .main-container>.n-grid{grid-template-columns:minmax(0,1fr) minmax(0,3fr)!important}}
+#app .animated-progress .n-button{background:var(--n-fill);color:var(--n-on);padding:var(--n-3);border-radius:var(--n-round)}
+/* Scan workspace: a single document/settings/action pane alongside the actual preview. */
+#app .scan-back{margin-bottom:var(--n-4)}
+#app .scan-workspace{display:grid;gap:var(--n-gap);grid-template-columns:minmax(0,1fr);align-items:stretch}
+#app .scan-sidebar-track,#app .scan-preview{min-width:0}
+#app .scan-sidebar{display:flex;flex-direction:column;min-width:0;min-height:0;background:var(--n-paper);border:var(--n-border);border-radius:var(--n-panel);overflow:hidden}
+#app .scan-document{display:grid;gap:var(--n-2);padding:var(--n-2) var(--n-3);border-bottom:var(--n-border);flex:none}
+#app .scan-file-info{display:flex;align-items:center;gap:var(--n-2);min-width:0;font-size:var(--n-caption);color:var(--n-muted)}
+#app .scan-file-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+#app .scan-file-size{flex:none;white-space:nowrap}
+#app .scan-controls{min-height:0;min-width:0;flex:1;padding:var(--n-2) var(--n-4);overflow:auto;scrollbar-gutter:stable}
+#app .scan-settings-title{margin:0 0 var(--n-1);font-size:var(--n-text);font-weight:600;line-height:var(--n-lead);color:var(--n-ink)}
+#app .scan-setting-group{min-width:0;padding:var(--n-1) 0}
+#app .scan-setting-group+.scan-setting-group{border-top:var(--n-border)}
+#app .scan-setting-group h3{font-size:var(--n-caption);font-weight:600;color:var(--n-muted);line-height:var(--n-lead);margin:0 0 var(--n-1)}
+#app .scan-switch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--n-2)}
+#app .scan-switch-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--n-1);min-height:var(--n-control);font-size:var(--n-caption)}
+#app .scan-switch-row .n-switch{--n-rail-color:var(--n-switch-off)!important;--n-rail-color-active:var(--n-fill)!important;--n-text-color:var(--n-on)!important}
+#app .scan-switch-control{display:flex;align-items:center;gap:var(--n-1);min-width:0;flex-wrap:wrap}
+#app .scan-switch-state{font-size:var(--n-caption);color:var(--n-muted);line-height:var(--n-lead);overflow-wrap:anywhere}
+#app .scan-switch-row label{min-width:0;overflow-wrap:anywhere;color:var(--n-ink)}
+#app .scan-slider-control{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:var(--n-2);min-width:0}
+#app .scan-slider-heading{display:flex;align-items:baseline;gap:var(--n-1);justify-content:space-between;font-size:var(--n-caption);line-height:var(--n-lead);color:var(--n-ink)}
+#app .scan-slider-heading label{min-width:0;overflow-wrap:anywhere}
+#app .scan-slider-heading output{white-space:nowrap;flex:none;color:var(--n-accent);font-variant-numeric:tabular-nums;font-weight:600}
+#app .scan-slider-input{appearance:none;width:100%;min-width:0;box-sizing:border-box;margin:0;height:var(--n-control);background:transparent;cursor:pointer}
+#app .scan-slider-input::-webkit-slider-runnable-track{height:var(--n-1);border-radius:var(--n-pill);background:linear-gradient(to right,var(--n-fill) 0,var(--n-fill) var(--scan-progress),var(--n-control-line) var(--scan-progress),var(--n-control-line) 100%)}
+#app .scan-slider-input::-webkit-slider-thumb{appearance:none;width:var(--n-scan-thumb);height:var(--n-scan-thumb);border-radius:var(--n-pill);background:var(--n-fill);border:var(--n-scan-thumb-border);margin-top:var(--n-scan-thumb-offset)}
+#app .scan-slider-input::-moz-range-track{height:var(--n-1);border-radius:var(--n-pill);background:var(--n-control-line)}
+#app .scan-slider-input::-moz-range-progress{height:var(--n-1);border-radius:var(--n-pill);background:var(--n-fill)}
+#app .scan-slider-input::-moz-range-thumb{width:var(--n-scan-thumb);height:var(--n-scan-thumb);border-radius:var(--n-pill);background:var(--n-fill);border:var(--n-scan-thumb-border)}
+#app .scan-actions{flex:none;border-top:var(--n-border);padding:var(--n-2) var(--n-3);background:var(--n-paper)}
+#app .scan-actions .animated-progress{border:0;border-radius:0;background:transparent;padding:0}
+#app .scan-actions .animated-progress .n-card__content{padding:0}
+#app .scan-actions .animated-progress .n-space{display:block!important}
+#app .scan-actions .animated-progress .n-button{width:100%;min-height:var(--n-control);justify-content:center;padding:var(--n-2) var(--n-3)}
+@media(min-width:1024px){#app .scan-workspace{grid-template-columns:minmax(var(--n-scan-sidebar),1fr) minmax(0,2.5fr)}#app .scan-sidebar-track{position:relative;min-height:var(--n-scan-sidebar-min)}#app .scan-sidebar{position:absolute;inset:0}#app .scan-controls{overflow-y:auto;overscroll-behavior:contain}}
+@media(min-width:1200px){#app .scan-workspace{grid-template-columns:minmax(var(--n-scan-sidebar),1fr) minmax(0,3fr)}}
+
+#app:has(.scan-workspace){min-height:var(--n-screen-min);background:var(--n-bg)}
+#app .scan-preview .n-grid{gap:var(--n-gap)!important}
+#app .scan-preview-card .n-card-cover{padding:0}
+#app .scan-preview-heading{margin:0;padding:var(--n-3) var(--n-4);border-bottom:var(--n-border);font-size:var(--n-caption);line-height:var(--n-lead);font-weight:600;color:var(--n-muted)}
+#app .scan-preview-card-result .scan-preview-heading{background:var(--n-soft);color:var(--n-accent)}
+#app .scan-preview-image{padding:var(--n-2)}
+
+/* At tablet widths both previews remain comparable without stretching a tall sidebar. */
+@media(min-width:600px) and (max-width:1023px){#app .scan-preview .n-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#app .scan-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--n-3) var(--n-4)}#app .scan-settings-title{grid-column:1/-1;margin:0}#app .scan-setting-group+.scan-setting-group{border-top:0}}
+@media(min-width:840px) and (max-width:1023px){#app .scan-settings{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+}
