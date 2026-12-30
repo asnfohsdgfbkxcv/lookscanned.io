@@ -1,37 +1,37 @@
 <template>
   <MainContainer>
-    <div style="margin-bottom: 25px">
+    <div class="scan-back">
       <BackToIndex />
     </div>
-    <n-grid x-gap="25" y-gap="25" :cols="12" item-responsive responsive="screen">
-      <n-grid-item span="12 s:5 m:4 l:3">
-        <n-space vertical>
-          <PDFUpload @update:pdf="pdf = $event" />
-          <PDFInfo :pdf="pdf" v-if="pdf" />
-
-          <ScanSettingsCard v-model:config="config" />
-
-          <SaveButtonCard
-            @generate="generate"
-            :progress="progress"
-            :saving="saving"
-            :pdf="scannedPDF"
-          />
-        </n-space>
-      </n-grid-item>
-      <n-grid-item span="12 s:7 m:8 l:9">
+    <ScanWorkspace>
+      <template #document>
+        <PDFUpload @update:pdf="pdf = $event" />
+        <PDFInfo :pdf="pdf" v-if="pdf" />
+      </template>
+      <template #settings>
+        <ScanSettingsCard v-model:config="config" />
+      </template>
+      <template #actions>
+        <SaveButtonCard
+          @generate="generate"
+          :progress="progress"
+          :saving="saving"
+          :pdf="scannedPDF"
+        />
+      </template>
+      <template #preview>
         <PreviewCompare
           :pdfRenderer="pdfRenderer"
           :scanRenderer="scanRenderer"
           :scale="config.scale"
         />
-      </n-grid-item>
-    </n-grid>
+      </template>
+    </ScanWorkspace>
   </MainContainer>
 </template>
 
 <script lang="ts" setup>
-import { NGrid, NGridItem, NSpace } from 'naive-ui'
+import ScanWorkspace from '@/components/ScanWorkspace.vue'
 import MainContainer from '@/components/MainContainer.vue'
 import { type ScanConfig, defaultConfig, MagicaScanner } from '@/utils/scan-renderer/magica-scan'
 import ScanSettingsCard from '@/components/scan-settings/ScanSettingsCard.vue'

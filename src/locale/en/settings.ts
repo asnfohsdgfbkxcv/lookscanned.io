@@ -1,4 +1,10 @@
 export const settings = {
+  originalDocument: 'Original document',
+  scannedResult: 'Scanned result',
+  groupPage: 'Page',
+  groupTone: 'Tone',
+  groupTexture: 'Texture',
+  preview: 'Document preview',
   settings: 'Customization',
   attenuate: 'Noise',
   noise: 'Noise',
